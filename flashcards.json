@@ -1,0 +1,3002 @@
+[
+ {
+  "chapter": 1,
+  "front": "Most sensitive and often neglected early vital sign of deterioration?",
+  "back": "Respiratory rate; 25 or more in an adult warrants bedside assessment.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "NEWS2 aggregate score that triggers an emergency response?",
+  "back": "7 or more, with continuous monitoring and critical care review.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "NEWS2 score for 1 parameter scoring 3 with low total?",
+  "back": "Urgent ward doctor review despite a low aggregate.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Extra NEWS2 points for supplemental oxygen?",
+  "back": "2 points.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "When is NEWS2 saturation scale 2 (88% to 92%) used?",
+  "back": "Only for documented hypercapnic respiratory failure, recorded by a senior clinician.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Normal PaCO2 in late pregnancy?",
+  "back": "About 4 kPa (30 mmHg); a nonpregnant normal value is a warning.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "GCS level that generally signals an airway at risk?",
+  "back": "8 or less.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Capillary glucose threshold for immediate correction?",
+  "back": "Below 4 mmol/L (72 mg/dL).",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Components of an SBAR referral?",
+  "back": "Situation, background, assessment, recommendation.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Three questions before ICU admission?",
+  "back": "Need for ICU-only therapy, realistic chance of acceptable recovery, and patient wishes.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Clinical Frailty Scale range and timing?",
+  "back": "1 to 9, describing baseline function before the acute illness.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Elements of a time-limited ICU trial?",
+  "back": "Agreed treatments, markers of improvement or failure, and a review date (often 48 to 72 hours).",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Triage aim under crisis surge conditions?",
+  "back": "Save the most lives with limited resources, using agreed, fair, reviewable rules.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Minimum transport monitoring for a ventilated patient?",
+  "back": "ECG, pulse oximetry, blood pressure, waveform capnography, with 2 trained escorts.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Oxygen supply rule for transfer?",
+  "back": "Calculate minute volume plus bias flow times duration, then carry at least double.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 1,
+  "front": "Afferent versus efferent limb of a rapid response system?",
+  "back": "Afferent detects and calls; efferent is the team that responds.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Adult chest compression depth and rate?",
+  "back": "5 to 6 cm at 100 to 120 per minute with full recoil.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Are agonal gasps breathing?",
+  "back": "No; unresponsive with agonal breathing means cardiac arrest, start CPR.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Shockable arrest rhythms?",
+  "back": "Ventricular fibrillation and pulseless ventricular tachycardia.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Timing of epinephrine in non-shockable arrest?",
+  "back": "1 mg as soon as possible, then every 3 to 5 minutes.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Timing of epinephrine in shockable arrest?",
+  "back": "1 mg after the third shock, then every 3 to 5 minutes.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Amiodarone doses in refractory VF or pVT?",
+  "back": "300 mg after the third shock, 150 mg after the fifth.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Ventilation rate after an advanced airway during CPR?",
+  "back": "10 breaths per minute with continuous compressions.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Sudden sustained rise in end-tidal CO2 during CPR?",
+  "back": "Suggests return of spontaneous circulation.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "The 4 Hs of reversible arrest?",
+  "back": "Hypoxia, hypovolemia, hypo/hyperkalemia and metabolic, hypo/hyperthermia.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "The 4 Ts of reversible arrest?",
+  "back": "Tension pneumothorax, tamponade, toxins, thrombosis.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "CPR duration after thrombolysis for suspected pulmonary embolism?",
+  "back": "Continue at least 60 to 90 minutes before stopping.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Key maneuver in arrest after 20 weeks gestation?",
+  "back": "Manual left uterine displacement; prepare for delivery around 5 minutes.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Oxygen saturation target after ROSC?",
+  "back": "94% to 98%, or PaO2 10 to 13 kPa.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Temperature strategy for comatose survivors of arrest?",
+  "back": "Actively prevent fever, 37.5 degrees Celsius or below, for 36 to 72 hours.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Earliest time to predict poor neurological outcome after ROSC?",
+  "back": "72 hours, after excluding confounders, with at least 2 concordant predictors.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 2,
+  "front": "Drugs below 30 degrees Celsius in hypothermic arrest?",
+  "back": "Epinephrine 1 mg once only; from 30 to 35 degrees give it every 6 to 10 minutes.",
+  "domain": "resuscitation"
+ },
+ {
+  "chapter": 3,
+  "front": "Definition of shock?",
+  "back": "Circulatory failure with inadequate tissue oxygen delivery or use; not simply hypotension.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Three clinical windows of hypoperfusion?",
+  "back": "Skin, kidneys, and brain.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Normal shock index and concerning value?",
+  "back": "About 0.5 to 0.7; above 1 suggests circulatory compromise.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Four mechanisms of shock?",
+  "back": "Hypovolemic, cardiogenic, obstructive, distributive.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Hemodynamic profile of cardiogenic shock?",
+  "back": "Low cardiac index, high filling pressures, high systemic vascular resistance.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Hypotension, raised JVP, clear lungs, inferior infarct?",
+  "back": "Right ventricular infarction: cautious fluid, avoid nitrates.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "TAPSE value indicating RV dysfunction?",
+  "back": "Below 17 mm.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Passive leg raise threshold for fluid responsiveness?",
+  "back": "Stroke volume or velocity time integral rise of 10% or more.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Conditions for valid pulse pressure variation?",
+  "back": "Full controlled ventilation, sinus rhythm, tidal volume at least 8 mL/kg, closed chest.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Tranexamic acid in gastrointestinal bleeding?",
+  "back": "Not recommended; no mortality benefit and more venous thrombosis.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "First-line drug and dose in adult anaphylaxis?",
+  "back": "Epinephrine 0.5 mg intramuscularly in the anterolateral thigh.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Interval for repeat intramuscular epinephrine?",
+  "back": "5 minutes if no improvement.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Definition of refractory anaphylaxis?",
+  "back": "Persisting symptoms after 2 appropriate intramuscular epinephrine doses.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Drug for anaphylaxis resistant due to beta-blockers?",
+  "back": "Glucagon intravenously.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Tryptase sampling times?",
+  "back": "As soon as possible, 1 to 2 hours after onset (by 4), and baseline after 24 hours.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 3,
+  "front": "Position of a hypotensive patient with anaphylaxis?",
+  "back": "Flat with legs raised; no sudden standing or walking.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Preferred resuscitation fluid for most critically ill adults?",
+  "back": "Balanced crystalloid; saline for brain injury or hypochloremic alkalosis.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Initial crystalloid suggested in sepsis-induced hypoperfusion?",
+  "back": "At least 30 mL/kg in the first 3 hours with reassessment.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Albumin dose after large volume paracentesis?",
+  "back": "6 to 8 g per liter removed when more than 5 L drained.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Fluid class to avoid in critical illness due to kidney injury?",
+  "back": "Hydroxyethyl starch.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "First-line vasopressor in septic shock?",
+  "back": "Norepinephrine.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Usual fixed dose of vasopressin in septic shock?",
+  "back": "About 0.03 units per minute, added when norepinephrine escalates.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Hydrocortisone dose in refractory septic shock?",
+  "back": "200 mg per day, as 50 mg 6-hourly or infusion.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Antidote infiltration for vasopressor extravasation?",
+  "back": "Phentolamine.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Elimination hazard of milrinone?",
+  "back": "Renally cleared; accumulates in kidney injury causing hypotension and arrhythmia.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Cardiac power output formula and high-risk value?",
+  "back": "MAP x CO / 451; below about 0.6 W.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Timing of intra-aortic balloon inflation?",
+  "back": "Inflates in diastole and deflates before systole.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Contraindications to balloon pump?",
+  "back": "Significant aortic regurgitation and aortic dissection.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Main harms of microaxial flow pumps?",
+  "back": "Bleeding, limb ischemia, hemolysis, and kidney replacement therapy.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Where to monitor for differential oxygenation on VA-ECMO?",
+  "back": "Right radial artery.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Effect of femoral VA-ECMO on the left ventricle?",
+  "back": "Raises afterload; may cause distension, edema, and thrombus.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 4,
+  "front": "Arterially placed large central catheter: first action?",
+  "back": "Leave in place and call vascular surgery or interventional radiology.",
+  "domain": "hemodynamics"
+ },
+ {
+  "chapter": 5,
+  "front": "Blood gas definition of type 1 respiratory failure?",
+  "back": "PaO2 below 8 kPa (60 mmHg) with normal or low PaCO2.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Blood gas definition of type 2 respiratory failure?",
+  "back": "PaO2 below 8 kPa with PaCO2 above 6 kPa (45 mmHg).",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Mechanism of hypoxemia that responds poorly to oxygen?",
+  "back": "Right to left shunt.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "A-a gradient use in hypoxemia?",
+  "back": "Normal gradient suggests hypoventilation; raised gradient indicates lung pathology.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Vital capacity that usually prompts ventilation in neuromuscular disease?",
+  "back": "Below about 15 mL/kg.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Oxygen target for patients at risk of hypercapnia?",
+  "back": "88% to 92%.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Device giving fixed inspired oxygen fraction?",
+  "back": "Venturi mask.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Minimum flow on a simple face mask?",
+  "back": "5 L/min to avoid rebreathing.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "ROX index formula?",
+  "back": "(SpO2/FiO2) divided by respiratory rate.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "ROX value linked with lower intubation risk in pneumonia?",
+  "back": "4.88 or higher at 2, 6, or 12 hours.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Main indication for bilevel NIV?",
+  "back": "COPD exacerbation with pH below 7.35 and PaCO2 above 6.5 kPa despite therapy.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Usual CPAP pressure in cardiogenic pulmonary edema?",
+  "back": "5 to 10 cm H2O.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "When to repeat blood gas after starting NIV?",
+  "back": "About 1 hour, then 4 to 6 hours.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Danger of prolonged HFNO in a failing patient?",
+  "back": "Delayed intubation with higher mortality.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Safe triangle borders for chest drain?",
+  "back": "Lateral edge of pectoralis major, anterior edge of latissimus dorsi, fifth intercostal space.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 5,
+  "front": "Intercostal needle entry relative to rib?",
+  "back": "Just above the upper border of the rib.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Approximate rate of major peri-intubation adverse events in critically ill adults?",
+  "back": "About 45%, mostly cardiovascular instability.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "MACOCHA score predicting difficult intubation?",
+  "back": "3 or more.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Preoxygenation method that halved hypoxemia compared with oxygen mask?",
+  "back": "Noninvasive ventilation.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Rocuronium dose for rapid sequence induction?",
+  "back": "1.0 to 1.2 mg/kg.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Key contraindications to succinylcholine?",
+  "back": "Hyperkalemia, late burns or crush, neuromuscular disease, denervation, immobility, malignant hyperthermia.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Sugammadex dose for immediate reversal of rocuronium?",
+  "back": "16 mg/kg.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Induction agent suppressing adrenal cortisol synthesis?",
+  "back": "Etomidate.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Gold standard confirmation of tracheal intubation?",
+  "back": "Sustained waveform capnography trace.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Target tracheal cuff pressure?",
+  "back": "20 to 30 cm H2O.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Typical tube depth at teeth in adults?",
+  "back": "About 21 cm in women and 23 cm in men.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "DAS 2025 limit on intubation attempts?",
+  "back": "3 attempts plus 1 by a more experienced operator.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "DAS Plans A to D?",
+  "back": "Intubation, supraglottic airway, facemask ventilation, front-of-neck access.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Recommended adult front-of-neck technique?",
+  "back": "Scalpel cricothyroidotomy with bougie and 6.0 mm cuffed tube.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "DOPES mnemonic?",
+  "back": "Displacement, obstruction, pneumothorax, equipment failure, stacked breaths.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Finding suggesting laryngeal edema before extubation?",
+  "back": "Absent or small cuff leak.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 6,
+  "front": "Oxygen route in a laryngectomy patient?",
+  "back": "Only via the neck stoma.",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Predicted body weight formula for an adult man",
+  "back": "50 + 0.91 x (height in cm - 152.4) kg",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Predicted body weight formula for an adult woman",
+  "back": "45.5 + 0.91 x (height in cm - 152.4) kg",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Peak airway pressure rises, plateau unchanged: meaning?",
+  "back": "Increased airway resistance: bronchospasm, secretions, kinked or bitten tube",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Peak and plateau pressures rise together: meaning?",
+  "back": "Reduced compliance: pneumothorax, edema, collapse, endobronchial tube, tense abdomen",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "How is driving pressure calculated?",
+  "back": "Plateau pressure minus total PEEP; common goal below 15 cmH2O",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "How is static respiratory compliance calculated?",
+  "back": "Tidal volume divided by driving pressure (plateau minus total PEEP)",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "How is intrinsic PEEP measured?",
+  "back": "End-expiratory hold in a passive patient: total PEEP minus set PEEP",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Flow trace sign of gas trapping",
+  "back": "Expiratory flow does not return to zero before the next breath",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Sudden hypotension with severe gas trapping: immediate maneuver",
+  "back": "Briefly disconnect the circuit to allow exhalation, while considering tension pneumothorax",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Meaning of the DOPES mnemonic",
+  "back": "Displacement, obstruction, pneumothorax, equipment failure, stacked breaths",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Cause and fix of double triggering",
+  "back": "Patient effort outlasts inspiratory time; lengthen it or use pressure control",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Initial ventilation after intubating severe metabolic acidosis",
+  "back": "Match the previous high minute ventilation and recheck gases early",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "PaCO2 target in acute brain injury without herniation",
+  "back": "Normal range, 4.7 to 6.0 kPa (35 to 45 mmHg)",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Target endotracheal cuff pressure",
+  "back": "20 to 30 cmH2O",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Head-of-bed angle to prevent ventilator-associated pneumonia",
+  "back": "30 to 45 degrees unless contraindicated",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 7,
+  "front": "Usual PSV cycle-off criterion",
+  "back": "Inspiratory flow falls to a set fraction of peak, often about 25%",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "ARDS onset window in the global definition",
+  "back": "Within 1 week of a known insult or new or worsening respiratory symptoms",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "SpO2/FiO2 threshold for ARDS",
+  "back": "315 or lower, valid when SpO2 is 97% or less",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Minimum high-flow oxygen rate to apply ARDS criteria in nonintubated patients",
+  "back": "30 L/min",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "ARDS severity bands by PaO2/FiO2 (intubated)",
+  "back": "Mild 201-300, moderate 101-200, severe 100 mmHg or less",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Lung-protective tidal volume in ARDS",
+  "back": "6 mL/kg predicted body weight (range 4 to 8)",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Plateau pressure limit in ARDS",
+  "back": "30 cmH2O or lower",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Oxygenation target in ARDS",
+  "back": "SpO2 88-95% or PaO2 7.3-10.7 kPa (55-80 mmHg)",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Usual PaO2/FiO2 trigger for prone positioning",
+  "back": "Below 150 mmHg despite optimized settings, FiO2 0.6+ and PEEP 5+",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Minimum duration of a prone session",
+  "back": "16 consecutive hours",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Guidance on prolonged recruitment maneuvers in ARDS",
+  "back": "Recommended against: hypotension, barotrauma, possible higher mortality with very high PEEP",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Fluid strategy in ARDS after shock resolves",
+  "back": "Conservative: neutral or negative balance, which increases ventilator-free days",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Blood gas criteria for ECMO from a major ARDS trial",
+  "back": "PaO2/FiO2 <50 for 3 h, <80 for 6 h, or pH <7.25 with PaCO2 60+ for 6 h",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Meaning of rising drainage saturation with falling arterial saturation on VV-ECMO",
+  "back": "Recirculation; check cannula position",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "ROX index formula and reassuring value",
+  "back": "(SpO2/FiO2)/respiratory rate; 4.88 or higher on high-flow suggests lower intubation risk",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Bronchoalveolar lavage finding in acute eosinophilic pneumonia",
+  "back": "More than 25% eosinophils; responds to corticosteroids",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 8,
+  "front": "Effect of inhaled nitric oxide in ARDS",
+  "back": "Temporary oxygenation gain, no mortality benefit; risk of kidney injury and methemoglobinemia",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Rapid shallow breathing index and favorable cutoff",
+  "back": "Respiratory rate / tidal volume (L); below 105 favors success",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Typical pressure support spontaneous breathing trial settings",
+  "back": "Pressure support 5-8 cmH2O with PEEP 0-5 cmH2O",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Usual duration of a spontaneous breathing trial",
+  "back": "30 minutes is usually as informative as 120",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Readiness FiO2 and PEEP thresholds for weaning",
+  "back": "FiO2 0.4 or less and PEEP 8 cmH2O or less",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Definition of prolonged weaning",
+  "back": "More than 3 spontaneous breathing trials or more than 7 days",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Cardiac mechanism of weaning failure",
+  "back": "Loss of positive pressure raises venous return and LV afterload, causing pulmonary edema",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Cuff leak volume suggesting laryngeal edema",
+  "back": "Below about 110 mL",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Corticosteroid regimen before extubation with low cuff leak",
+  "back": "Methylprednisolone 20 mg IV every 4 h for 4 doses, starting 12 h before",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Preferred support after extubation in high-risk patients",
+  "back": "Preventive noninvasive ventilation, started immediately",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "First treatment of post-extubation stridor",
+  "back": "Sit up, oxygen, nebulized epinephrine, corticosteroid, call airway expert; reintubate early",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Oxygen delivery after total laryngectomy",
+  "back": "Through the neck stoma only; no connection to mouth or nose",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Essential step before fitting a speaking valve",
+  "back": "Deflate the tracheostomy cuff completely and check exhalation",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Meaning of a sentinel bleed from a tracheostomy",
+  "back": "Possible tracheoinnominate fistula; urgent senior and surgical review",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Temporizing measures for massive tracheoinnominate bleeding",
+  "back": "Overinflate cuff, digital compression via stoma, intubate from above, hemorrhage and surgical teams",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "Earliest usual first change of a percutaneous tracheostomy tube",
+  "back": "About 7 to 10 days, by an experienced clinician",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 9,
+  "front": "MRC sum score defining ICU-acquired weakness",
+  "back": "Below 48 out of 60",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Significance of a normal PaCO2 in acute severe asthma",
+  "back": "Fatigue and impending respiratory failure",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Normal PaCO2 range in pregnancy",
+  "back": "About 3.7 to 4.3 kPa (28 to 32 mmHg)",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Peak flow defining life-threatening asthma (British criteria)",
+  "back": "Below 33% of best or predicted",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "GINA oxygen threshold and adult target in acute asthma",
+  "back": "Give if SpO2 <92%; target 92-95%",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "IV magnesium dose in severe asthma",
+  "back": "2 g over 20 minutes",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Nebulized ipratropium dose in severe acute asthma",
+  "back": "0.5 mg, every 20 minutes for 3 doses then every 4-6 h",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Initial ventilator rate and I:E aim in intubated asthma",
+  "back": "Rate 10-14 with expiration at least 4 times inspiration",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Induction agent with bronchodilator effect",
+  "back": "Ketamine, 1-2 mg/kg",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "SpO2 target in COPD patients at risk of CO2 retention",
+  "back": "88 to 92%",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Blood gas threshold for NIV in COPD exacerbation",
+  "back": "pH 7.35 or lower with PaCO2 6.0 kPa (45 mmHg) or higher",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Typical starting NIV pressures in COPD",
+  "back": "IPAP 10-12 and EPAP 4-5 cmH2O, then titrate IPAP up",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Standard corticosteroid course in COPD exacerbation",
+  "back": "Prednisone or prednisolone 40 mg daily for 5 days",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Indications for antibiotics in COPD exacerbation",
+  "back": "Increased sputum purulence with more volume or dyspnea, or need for ventilatory support",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Rome criteria for severe COPD exacerbation",
+  "back": "Moderate criteria plus PaCO2 >45 mmHg with pH <7.35",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "Arrhythmia with 3 or more P wave shapes in COPD",
+  "back": "Multifocal atrial tachycardia; treat hypoxemia, electrolytes and the cause",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 10,
+  "front": "PaO2 threshold for long-term oxygen in stable COPD",
+  "back": "7.3 kPa (55 mmHg) or less; 15 hours or more daily",
+  "domain": "respiratory"
+ },
+ {
+  "chapter": 11,
+  "front": "Wells score cutoff for PE likely",
+  "back": "Total above 4",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Age-adjusted D-dimer cutoff over age 50",
+  "back": "Age x 10 micrograms/L fibrinogen equivalent units",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Simplified PESI items",
+  "back": "Age >80, cancer, cardiopulmonary disease, HR 110+, SBP <100, SpO2 <90%",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "McConnell sign",
+  "back": "RV free wall hypokinesis with apical sparing, suggesting acute pressure overload",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "2026 AHA/ACC PE category E",
+  "back": "Cardiopulmonary failure: persistent hypotension with shock (E1), refractory shock or arrest (E2)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Standard systemic alteplase dose in high-risk PE",
+  "back": "100 mg IV over 2 hours",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "CPR duration after thrombolysis for PE arrest",
+  "back": "At least 60 to 90 minutes",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Weight-based unfractionated heparin regimen for PE",
+  "back": "80 units/kg bolus, then 18 units/kg/h",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Enoxaparin treatment dose and renal adjustment",
+  "back": "1 mg/kg every 12 h; once daily if creatinine clearance <30 mL/min",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Apixaban initial regimen for PE",
+  "back": "10 mg twice daily for 7 days, then 5 mg twice daily",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Anticoagulant of choice for PE in pregnancy",
+  "back": "Low molecular weight heparin",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Indication for an inferior vena cava filter",
+  "back": "Acute proximal clot or PE with contraindication to anticoagulation, or recurrence despite it",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Hemodynamic definition of pulmonary hypertension",
+  "back": "Mean pulmonary artery pressure above 20 mmHg at right heart catheterization",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Danger of interrupting IV epoprostenol",
+  "back": "Half-life of minutes; rebound pulmonary hypertensive crisis and death",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Typical timing and platelet fall in heparin-induced thrombocytopenia",
+  "back": "5-10 days after starting heparin, fall over 50%, with thrombosis",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 11,
+  "front": "Screening test for chronic thromboembolic pulmonary hypertension",
+  "back": "Ventilation-perfusion scan after at least 3 months of anticoagulation",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "STEMI ECG thresholds in V2-V3",
+  "back": "2.5 mm men under 40, 2 mm men 40 or older, 1.5 mm women; 1 mm in other contiguous leads",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "ST depression in V1-V3 with chest pain: next ECG step",
+  "back": "Record posterior leads V7-V9; 0.5 mm elevation indicates posterior infarction",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Lead to record in every inferior STEMI",
+  "back": "V4R, to detect right ventricular infarction",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Primary PCI time target from first medical contact",
+  "back": "90 minutes at a PCI center; 120 minutes if transfer is needed",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "When to give fibrinolysis in STEMI",
+  "back": "Symptoms within 12 hours and PCI not achievable within 120 minutes of diagnosis",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Tenecteplase dose range and age adjustment",
+  "back": "30 to 50 mg by weight; halve the dose at 75 years or older (European practice)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Sign of failed fibrinolysis",
+  "back": "Less than 50% ST resolution at 60 to 90 minutes, ongoing pain or instability: rescue PCI",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Very high risk NSTEMI: timing of angiography",
+  "back": "Immediately, within 2 hours",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Prasugrel absolute caution in stroke history",
+  "back": "Contraindicated after any stroke or transient ischemic attack",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Revascularization in infarct cardiogenic shock with multivessel disease",
+  "back": "Culprit lesion only at the first procedure",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Triad of right ventricular infarction",
+  "back": "Hypotension, raised jugular venous pressure and clear lungs",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Treatment priorities in right ventricular infarction",
+  "back": "Reperfusion, cautious 250 mL boluses, keep AV synchrony, inotropes; avoid nitrates and diuretics",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Murmur of post-infarct ventricular septal rupture",
+  "back": "Harsh pansystolic murmur at the lower left sternal edge, often with a thrill",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Why the posteromedial papillary muscle ruptures more often",
+  "back": "It often has a single coronary blood supply",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Treatment of early post-infarction pericarditis",
+  "back": "Higher-dose aspirin with acetaminophen; avoid corticosteroids and other NSAIDs",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 12,
+  "front": "Type 2 myocardial infarction",
+  "back": "Infarction from oxygen supply-demand mismatch, such as sepsis, anemia or tachyarrhythmia",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "ESC 2026 ejection fraction phenotypes",
+  "back": "HFrEF: LVEF below 50%. HFpEF: LVEF 50% or more",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Natriuretic peptide rule-out values in acute heart failure",
+  "back": "BNP below 100 pg/mL or NT-proBNP below 300 pg/mL",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "IV furosemide dose for a chronic oral user",
+  "back": "At least the daily oral dose, often 1 to 2.5 times it",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Inadequate early diuretic response",
+  "back": "Spot urine sodium below about 70 mmol/L at 2 hours or output below 100-150 mL/h in 6 hours",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Add-on diuretic useful when bicarbonate is raised",
+  "back": "IV acetazolamide 500 mg once daily",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "CPAP pressure for cardiogenic pulmonary edema",
+  "back": "5 to 10 cm H2O",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Hemodynamic profile of cardiogenic shock",
+  "back": "Cardiac index 2.2 L/min/m2 or less with raised filling pressure and hypoperfusion",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Cardiac power output formula and concerning value",
+  "back": "MAP x cardiac output / 451; below 0.6 W",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Pulmonary artery pulsatility index",
+  "back": "(PA systolic - PA diastolic) / right atrial pressure; below about 0.9 after infarction suggests RV failure",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "First vasopressor in cardiogenic shock",
+  "back": "Norepinephrine (noradrenaline)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Device contraindicated in acute severe aortic regurgitation",
+  "back": "Intra-aortic balloon pump",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Severe aortic stenosis thresholds",
+  "back": "Peak velocity 4 m/s or more, mean gradient 40 mm Hg or more, area 1.0 cm2 or less",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Pulsus paradoxus definition",
+  "back": "Inspiratory fall in systolic pressure greater than 10 mm Hg",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Hemopericardium in type A dissection: management",
+  "back": "Emergency surgery; only small-volume drainage if arrest is imminent",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Takotsubo with outflow obstruction on dobutamine",
+  "back": "Stop inotrope, give cautious fluid, use a vasoconstrictor",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 13,
+  "front": "Heart failure drugs avoided in pregnancy",
+  "back": "ACE inhibitors, angiotensin receptor blockers, neprilysin inhibitors, mineralocorticoid antagonists",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Unstable tachycardia adverse features",
+  "back": "Shock, syncope, myocardial ischemia or severe heart failure",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Adenosine dosing for stable SVT",
+  "back": "6 mg rapid bolus, then 12 mg (18 mg allowed in Europe)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "When to reduce the first adenosine dose to 3 mg",
+  "back": "Central line, heart transplant, dipyridamole",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Regular narrow tachycardia fixed at 150 per minute",
+  "back": "Suspect atrial flutter with 2:1 block",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "First shock energy for unstable atrial fibrillation",
+  "back": "Maximum output or at least 200 J biphasic, synchronized",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Rate control in AF with LVEF 40% or less",
+  "back": "Beta-blocker or digoxin (amiodarone if needed); avoid diltiazem and verapamil",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "AF duration above which elective cardioversion needs anticoagulation or TEE",
+  "back": "More than 24 hours or unknown (ESC 2024)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Drugs to avoid in pre-excited AF",
+  "back": "Adenosine, beta-blockers, calcium channel blockers, digoxin, IV amiodarone",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Electrical storm definition",
+  "back": "3 or more episodes of sustained VT or VF within 24 hours",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Treatment of torsades de pointes",
+  "back": "Stop QT drugs, magnesium 2 g IV, potassium 4.5-5.0 mmol/L, raise heart rate",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Atropine dose for unstable bradycardia",
+  "back": "1 mg (AHA) or 500 micrograms (ERC), repeated to 3 mg total",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Why atropine fails in a transplanted heart",
+  "back": "The heart is denervated, so vagal blockade has no effect",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Mobitz type II block",
+  "back": "Constant PR with sudden dropped beats; infranodal and may progress to complete block",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Confirming transcutaneous pacing capture",
+  "back": "Broad QRS after spikes plus a palpable femoral pulse or arterial trace",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Commonest cause of sudden loss of capture after transvenous pacing",
+  "back": "Lead displacement",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 14,
+  "front": "Preferred venous route for temporary transvenous pacing",
+  "back": "Right internal jugular vein",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Definition of hypertensive emergency",
+  "back": "Severe hypertension with acute ongoing organ damage",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Usual first-hour MAP reduction in hypertensive emergency",
+  "back": "No more than about 20 to 25%",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "BP before and after IV thrombolysis in stroke",
+  "back": "Below 185/110 before; below 180/105 for 24 hours after",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "BP target in spontaneous intracerebral hemorrhage (SBP 150-220)",
+  "back": "About 140 mm Hg, range 130 to 150",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Targets in acute aortic dissection",
+  "back": "Systolic below 120 mm Hg and heart rate 60 or less",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Drug order in aortic dissection",
+  "back": "Beta-blocker first, then vasodilator",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "ADD-RS and D-dimer rule-out",
+  "back": "Score 0-1 with D-dimer below 500 ng/mL",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Stanford type A dissection",
+  "back": "Involves the ascending aorta; emergency surgery",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Complicated type B dissection features",
+  "back": "Rupture, malperfusion, expansion, refractory pain or hypertension: TEVAR or surgery",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Nitroprusside toxicity clues",
+  "back": "Metabolic acidosis, rising lactate, confusion, tachyphylaxis (cyanide)",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Nicardipine infusion dosing",
+  "back": "5 mg/h, increase 2.5 mg/h every 5-15 min, maximum 15 mg/h",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Magnesium sulfate regimen for eclampsia",
+  "back": "4 g load, then 1-2 g/h for 24 hours after delivery or last seizure",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "First sign of magnesium toxicity and antidote",
+  "back": "Loss of patellar reflexes; calcium gluconate 1 g",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Severe preeclampsia BP needing prompt treatment",
+  "back": "160/110 mm Hg or higher",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Pheochromocytoma crisis: drug order",
+  "back": "Alpha blockade (phentolamine) before any beta-blocker",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 15,
+  "front": "Antihypertensive of choice in scleroderma renal crisis",
+  "back": "ACE inhibitor such as captopril",
+  "domain": "cardiovascular"
+ },
+ {
+  "chapter": 16,
+  "front": "Sepsis-3 definition",
+  "back": "Life-threatening organ dysfunction from a dysregulated host response to infection",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Septic shock criteria",
+  "back": "Vasopressor needed for MAP 65 or more and lactate above 2 mmol/L despite adequate fluid",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Screening preference in SSC 2026",
+  "back": "NEWS, NEWS2, MEWS or SIRS rather than qSOFA alone",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Antimicrobial timing in septic shock",
+  "back": "Immediately, ideally within 1 hour",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Antimicrobial timing in possible sepsis without shock",
+  "back": "Rapid assessment, then within 3 hours if concern persists",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Initial fluid volume for septic hypoperfusion",
+  "back": "At least 30 mL/kg balanced crystalloid within 3 hours, in reassessed boluses",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Passive leg raise positive response",
+  "back": "Stroke volume or VTI rise of about 10% or more",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Abnormal capillary refill time",
+  "back": "Longer than 3 seconds",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Initial MAP target age 65 or older in septic shock",
+  "back": "60 to 65 mm Hg",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "First and second vasopressors in septic shock",
+  "back": "Norepinephrine, then add vasopressin 0.03 units/min",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Corticosteroid regimen in septic shock",
+  "back": "Hydrocortisone 200 mg/day (50 mg every 6 hours or infusion)",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Beta-lactam administration strategy in sepsis",
+  "back": "Loading dose, then prolonged or continuous infusion",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Target time for source control",
+  "back": "As early as practical, ideally within 6 hours",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Fluids to avoid in sepsis",
+  "back": "Hydroxyethyl starch and gelatin",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Bicarbonate consideration in sepsis",
+  "back": "pH 7.2 or lower with stage 2-3 acute kidney injury",
+  "domain": "infection"
+ },
+ {
+  "chapter": 16,
+  "front": "Febrile neutropenia management",
+  "back": "Cultures and antipseudomonal beta-lactam within 1 hour",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Severe CAP: major criteria",
+  "back": "Septic shock needing vasopressors, or respiratory failure needing invasive ventilation; alternatively at least 3 minor criteria.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "CURB-65 components",
+  "back": "Confusion, urea over 7 mmol/L, respiratory rate 30 or more, SBP under 90 or DBP 60 or less, age 65 or more.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Empirical therapy for severe CAP",
+  "back": "Beta-lactam such as ceftriaxone plus a macrolide such as azithromycin, or plus a respiratory fluoroquinolone.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Steroid regimen in severe bacterial CAP",
+  "back": "Hydrocortisone 200 mg per day, started within 24 hours; not for influenza.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Definition of ventilator-associated pneumonia",
+  "back": "Pneumonia starting 48 hours or more after endotracheal intubation.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Usual antibiotic duration for VAP",
+  "back": "7 days, longer for abscess, empyema, poor response or certain organisms.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Pleural fluid features needing drainage",
+  "back": "Pus, organisms, pH below 7.2 or glucose below 2.2 mmol/L.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Timing of antibiotics in suspected meningitis",
+  "back": "Within 1 hour: blood cultures, dexamethasone, then antibiotics.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Indications for CT before lumbar puncture",
+  "back": "Focal deficit, new seizure, severely reduced consciousness or severe immunocompromise.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Antibiotic to add for Listeria risk",
+  "back": "Ampicillin 2 g every 4 hours, since cephalosporins do not cover Listeria.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Dexamethasone dose in bacterial meningitis",
+  "back": "10 mg every 6 hours for 4 days, with or before the first antibiotic dose.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Treatment of suspected HSV encephalitis",
+  "back": "Acyclovir 10 mg/kg IV every 8 hours; confirmed disease for 14 to 21 days.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Young woman with psychosis, seizures, dyskinesia and autonomic instability",
+  "back": "Anti-NMDA receptor encephalitis; look for ovarian teratoma.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Blood cultures before antibiotics in endocarditis",
+  "back": "3 sets from separate venipunctures, ideally at 30-minute intervals.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "New PR prolongation in aortic valve endocarditis",
+  "back": "Suggests aortic root abscess; urgent TEE and cardiac surgery referral.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 17,
+  "front": "Three main indications for surgery in endocarditis",
+  "back": "Heart failure, uncontrolled infection and prevention of embolism.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Antibiotic timing in septic shock",
+  "back": "Immediately, ideally within 1 hour of recognition.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "First dose of beta-lactam in sepsis with kidney injury",
+  "back": "Give a full loading dose; adjust later maintenance doses.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "PK/PD target for beta-lactams",
+  "back": "Time that free drug concentration stays above the MIC; use extended infusions.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Vancomycin target for serious MRSA infection",
+  "back": "AUC over 24 hours of 400 to 600 mg·h/L.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Why daptomycin is not used for pneumonia",
+  "back": "It is inactivated by pulmonary surfactant.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Preferred drugs for KPC-producing Enterobacterales",
+  "back": "Meropenem-vaborbactam, ceftazidime-avibactam or imipenem-relebactam.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Preferred drugs for NDM-producing Enterobacterales",
+  "back": "Aztreonam-avibactam or cefiderocol.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Preferred drug for OXA-48-like carbapenemase",
+  "back": "Ceftazidime-avibactam.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Organisms with inducible AmpC to remember",
+  "back": "Enterobacter cloacae complex, Klebsiella aerogenes, Citrobacter freundii.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Fulminant C. difficile treatment",
+  "back": "Oral or tube vancomycin 500 mg 4 times daily plus IV metronidazole, with surgical review.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Definition of febrile neutropenia",
+  "back": "Neutrophils below 0.5 x 10^9/L with temperature 38.3 °C once or 38.0 °C for 1 hour.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Persistent neutropenic fever with halo-sign nodules",
+  "back": "Invasive aspergillosis; start voriconazole or isavuconazole.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Indication for steroids in Pneumocystis pneumonia",
+  "back": "PaO2 below 70 mmHg on air or A-a gradient 35 mmHg or more.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "CMV treatment in critically ill transplant patient",
+  "back": "IV ganciclovir 5 mg/kg every 12 hours, dose adjusted to kidney function.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Azole effect on tacrolimus",
+  "back": "Azoles raise tacrolimus levels, causing nephrotoxicity; monitor levels.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 18,
+  "front": "Febrile asplenic patient",
+  "back": "Immediate ceftriaxone 2 g; risk of pneumococcus, meningococcus, H. influenzae, Capnocytophaga.",
+  "domain": "infection"
+ },
+ {
+  "chapter": 19,
+  "front": "KDIGO definition of AKI",
+  "back": "Creatinine rise of 26.5 µmol/L in 48 h, 1.5 times baseline in 7 days, or urine under 0.5 mL/kg/h for 6 h.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "KDIGO stage 3 urine criteria",
+  "back": "Below 0.3 mL/kg/h for 24 hours, or anuria for 12 hours.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "KDIGO stage 2 criteria",
+  "back": "Creatinine 2.0 to 2.9 times baseline, or urine below 0.5 mL/kg/h for 12 hours or more.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "First step in sudden anuria with a catheter",
+  "back": "Scan the bladder and flush or replace the catheter.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Urine dipstick blood positive with few red cells",
+  "back": "Hemoglobinuria or myoglobinuria; check creatine kinase.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Red cell casts in urine",
+  "back": "Glomerulonephritis or vasculitis.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Fluid choice to lower AKI risk in critical illness",
+  "back": "Balanced crystalloid; avoid hydroxyethyl starch.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Bicarbonate in severe AKI acidemia",
+  "back": "Consider if pH 7.20 or less with KDIGO stage 2 or 3 AKI.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Emergency indications for RRT",
+  "back": "Refractory acidosis, hyperkalemia, overload, uremic complications, dialyzable poisons.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Delivered effluent dose in continuous RRT",
+  "back": "20 to 25 mL/kg per hour; prescribe slightly more.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Preferred dialysis catheter sites in order",
+  "back": "Right internal jugular, femoral, left internal jugular; avoid subclavian.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Sign of citrate accumulation",
+  "back": "Total to ionized calcium ratio above 2.5 with acidosis and falling ionized calcium.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Citrate target ionized calcium values",
+  "back": "Post-filter 0.25 to 0.35 mmol/L; patient 1.0 to 1.2 mmol/L.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Cause of dialysis disequilibrium",
+  "back": "Rapid urea removal causing water shift into brain cells.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Treatment of hepatorenal syndrome",
+  "back": "Terlipressin with albumin under specialist supervision.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 19,
+  "front": "Recommended follow-up after AKI",
+  "back": "Creatinine, albuminuria and blood pressure at about 3 months.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Emergency treatment of symptomatic severe hyponatremia",
+  "back": "150 mL of 3% saline over 20 minutes, repeated as needed to raise sodium 4 to 6 mmol/L.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Correction limit for chronic hyponatremia",
+  "back": "10 mmol/L in first 24 hours, 8 mmol/L per 24 hours after; 8 if high risk.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Drug to halt overcorrection of hyponatremia",
+  "back": "Desmopressin 2 µg IV with 5% glucose.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Features of SIAD",
+  "back": "Euvolemia, urine osmolality above 100, urine sodium above 30, normal thyroid, adrenal and kidney function.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Free water deficit formula",
+  "back": "Total body water x (serum sodium/140 - 1).",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "First drug in hyperkalemia with ECG change",
+  "back": "Calcium chloride 10 mL of 10% or calcium gluconate 30 mL of 10%.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Insulin regimen for hyperkalemia",
+  "back": "10 units soluble insulin with 25 g glucose; monitor glucose closely.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Salbutamol dose for hyperkalemia",
+  "back": "10 to 20 mg nebulized.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Hypokalemia that resists replacement",
+  "back": "Check and replace magnesium.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Usual peripheral IV potassium rate limit",
+  "back": "10 mmol per hour; 20 mmol per hour centrally with ECG monitoring.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Initial treatment of severe hypercalcemia",
+  "back": "IV 0.9% saline, then calcitonin and zoledronic acid or denosumab.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Calcitonin dose in hypercalcemia",
+  "back": "4 units/kg every 12 hours; effect fades within about 48 hours.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Why massive transfusion lowers calcium",
+  "back": "Citrate in blood products binds ionized calcium.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "First sign of magnesium toxicity",
+  "back": "Loss of deep tendon reflexes; antidote calcium gluconate.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Threshold for severe hypophosphatemia",
+  "back": "Below 0.32 mmol/L (1.0 mg/dL).",
+  "domain": "renal"
+ },
+ {
+  "chapter": 20,
+  "front": "Vitamin to give before feeding the malnourished",
+  "back": "Thiamine, to prevent neurological harm in refeeding.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Normal arterial pH, PaCO2 and bicarbonate",
+  "back": "pH 7.35 to 7.45, PaCO2 35 to 45 mmHg, bicarbonate 22 to 26 mmol/L.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Winter formula",
+  "back": "Expected PaCO2 = 1.5 x bicarbonate + 8, plus or minus 2 mmHg.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Compensation in metabolic alkalosis",
+  "back": "PaCO2 rises about 0.7 mmHg per 1 mmol/L rise in bicarbonate.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Bicarbonate change in acute respiratory acidosis",
+  "back": "About 1 mmol/L rise per 10 mmHg rise in PaCO2.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Bicarbonate change in chronic respiratory acidosis",
+  "back": "About 3 to 4 mmol/L rise per 10 mmHg rise in PaCO2.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Anion gap formula",
+  "back": "Sodium minus (chloride plus bicarbonate).",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Albumin correction of anion gap",
+  "back": "Add 2.5 mmol/L for each 10 g/L of albumin below 40 g/L.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Raised osmolar gap with high anion gap and blurred vision",
+  "back": "Methanol poisoning; fomepizole and hemodialysis.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Fomepizole loading dose",
+  "back": "15 mg/kg, then 10 mg/kg every 12 hours for 4 doses, then 15 mg/kg.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Common cause of hyperchloremic acidosis in hospital",
+  "back": "Large volumes of 0.9% saline.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Negative urine anion gap with normal gap acidosis",
+  "back": "Gastrointestinal bicarbonate loss such as diarrhea.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Low urine chloride metabolic alkalosis",
+  "back": "Chloride-responsive: vomiting, gastric suction; give saline and potassium chloride.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Normal PaCO2 in late pregnancy",
+  "back": "About 28 to 32 mmHg; 40 mmHg suggests ventilatory failure.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Normal A-a gradient with hypoxemia",
+  "back": "Hypoventilation or low inspired oxygen.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 21,
+  "front": "Oxygen target in hypercapnia risk",
+  "back": "Saturation 88 to 92%.",
+  "domain": "renal"
+ },
+ {
+  "chapter": 22,
+  "front": "Three DKA diagnostic criteria",
+  "back": "Glucose ≥11.1 mmol/L or known diabetes; ketones ≥3.0 mmol/L (or urine 2+); pH <7.30 and/or bicarbonate <18 mmol/L.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "HHS diagnostic thresholds",
+  "back": "Glucose ≥33.3 mmol/L, effective osmolality >300 (total >320) mOsm/kg, ketones <3.0, pH ≥7.3, bicarbonate ≥15.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Formula for effective serum osmolality",
+  "back": "2 x sodium plus glucose, all in mmol/L.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "DKA with potassium 3.1 mmol/L: what about insulin?",
+  "back": "Hold insulin; replace potassium with cardiac monitoring until at least 3.5 mmol/L.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Fixed-rate insulin dose in DKA",
+  "back": "0.1 units/kg per hour of regular insulin, with fluids.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "When to add dextrose in DKA",
+  "back": "Glucose below 14 mmol/L (250 mg/dL); continue insulin, about 0.05 units/kg per hour if needed.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Insulin start in HHS",
+  "back": "0.05 units/kg per hour once glucose stops falling with fluids, or at once if significant ketoacidosis.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "DKA resolution criteria",
+  "back": "Ketones <0.6 mmol/L and venous pH ≥7.3 or bicarbonate ≥18 mmol/L.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Overlap when stopping intravenous insulin",
+  "back": "Give basal subcutaneous insulin 2 to 4 hours before stopping the infusion.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Drug class causing euglycemic ketoacidosis",
+  "back": "SGLT2 inhibitors.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Sodium correction for hyperglycemia",
+  "back": "Add about 1.6 mmol/L for each 5.6 mmol/L (100 mg/dL) glucose above 5.6 mmol/L.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "IV dextrose for unconscious hypoglycemia",
+  "back": "75 to 100 mL of 20% or 150 to 200 mL of 10% dextrose over 15 minutes.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Recurrent sulfonylurea hypoglycemia: adjunct drug",
+  "back": "Octreotide, with dextrose infusion and admission for at least 24 hours.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "High insulin with low C-peptide during hypoglycemia",
+  "back": "Exogenous insulin administration.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 22,
+  "front": "Glucose target for insulin infusion in critical illness",
+  "back": "About 7.8 to 10 mmol/L (140 to 180 mg/dL); avoid 4.4 to 7.7.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Immediate treatment of adrenal crisis",
+  "back": "Hydrocortisone 100 mg IV or IM, then 200 mg per 24 hours, plus isotonic saline and glucose.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Why is potassium usually normal in secondary adrenal insufficiency?",
+  "back": "Aldosterone secretion is preserved.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Glucocorticoid exposure that can suppress the adrenal axis",
+  "back": "About prednisolone 5 mg or more daily for over 3 to 4 weeks.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Order of thionamide and iodine in thyroid storm",
+  "back": "Thionamide first; iodine at least 1 hour later.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Propylthiouracil dosing in thyroid storm",
+  "back": "500 to 1,000 mg load, then 250 mg every 4 hours.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Burch-Wartofsky score suggesting thyroid storm",
+  "back": "45 or more highly suggestive; 25 to 44 impending.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Which drug before levothyroxine in myxedema coma?",
+  "back": "Hydrocortisone, to avoid precipitating adrenal crisis.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Levothyroxine IV loading dose in myxedema coma",
+  "back": "200 to 400 micrograms, lower end in older or cardiac patients.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Rewarming method in myxedema coma",
+  "back": "Passive blankets; avoid aggressive external warming (vasodilatation).",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Hydrocortisone regimen in septic shock",
+  "back": "200 mg daily as 50 mg 6-hourly or infusion when vasopressor need persists.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Diagnosis: sudden headache, visual loss and hypotension with a sellar mass",
+  "back": "Pituitary apoplexy; give hydrocortisone and refer to neurosurgery.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Urine and sodium findings in vasopressin deficiency",
+  "back": "Large volumes of dilute urine (osmolality <300) with rising sodium; give desmopressin and water.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "First drug class in pheochromocytoma crisis",
+  "back": "Alpha-blocker such as phentolamine, before any beta-blocker.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Preferred antithyroid drug in first trimester",
+  "back": "Propylthiouracil.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 23,
+  "front": "Thyroid tests in nonthyroidal illness",
+  "back": "Low T3, later low T4 and often low or normal TSH; do not treat, retest after recovery.",
+  "domain": "endocrine"
+ },
+ {
+  "chapter": 24,
+  "front": "Single laboratory result needed before thrombolysis in most patients",
+  "back": "Blood glucose.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Tenecteplase dose for ischemic stroke",
+  "back": "0.25 mg/kg as a bolus, maximum 25 mg.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Alteplase dose for ischemic stroke",
+  "back": "0.9 mg/kg (maximum 90 mg): 10% bolus, rest over 60 minutes.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Blood pressure limit before and after thrombolysis",
+  "back": "Below 185/110 mmHg before; 180/105 or lower for 24 hours after.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Standard time window for IV thrombolysis",
+  "back": "4.5 hours from last known well.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Thrombectomy window in selected patients",
+  "back": "Up to 24 hours with favorable imaging or clinical mismatch.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Effect of SBP below 140 mmHg after successful thrombectomy",
+  "back": "Worse outcomes; avoid.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Permissive hypertension threshold without reperfusion",
+  "back": "Treat only above 220/120 mmHg unless another indication.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Blood pressure target in acute intracerebral hemorrhage (SBP 150 to 220)",
+  "back": "Aim 140 mmHg, maintain 130 to 150.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Reversal agent for dabigatran",
+  "back": "Idarucizumab 5 g.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Warfarin-associated intracranial hemorrhage reversal",
+  "back": "4-factor prothrombin complex concentrate plus vitamin K 10 mg IV.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Cerebellar hemorrhage needing urgent surgery",
+  "back": "Deterioration, brainstem compression, hydrocephalus or volume 15 mL or more.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Nimodipine regimen in aneurysmal SAH",
+  "back": "60 mg every 4 hours enterally for 21 days.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Peak time of delayed cerebral ischemia after SAH",
+  "back": "Days 3 to 14.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 24,
+  "front": "Treatment of cerebral venous thrombosis with hemorrhage",
+  "back": "Therapeutic low-molecular-weight heparin despite the bleed.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Definition of status epilepticus",
+  "back": "Seizure of 5 minutes or more, or repeated seizures without recovery between.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "First-line IV benzodiazepine and dose",
+  "back": "Lorazepam 0.1 mg/kg, maximum 4 mg, may repeat once.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "First-line when no IV access in adult over 40 kg",
+  "back": "Intramuscular midazolam 10 mg.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Levetiracetam loading dose in status",
+  "back": "60 mg/kg, maximum 4,500 mg.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Antiseizure drug avoided in pregnancy",
+  "back": "Valproate.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Next test if consciousness does not recover after convulsions",
+  "back": "EEG for nonconvulsive status epilepticus.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Antibiotic that sharply lowers valproate levels",
+  "back": "Carbapenems.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Antidote for isoniazid seizures",
+  "back": "Pyridoxine, gram for gram, or 5 g if dose unknown.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Ventilatory warning thresholds in neuromuscular weakness",
+  "back": "Vital capacity <20 mL/kg, MIP weaker than -30, MEP <40 cmH2O.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Treatments for Guillain-Barré syndrome",
+  "back": "IVIg 0.4 g/kg daily for 5 days or plasma exchange; no steroids.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Drugs that worsen myasthenia",
+  "back": "Aminoglycosides, fluoroquinolones, magnesium, beta-blockers, neuromuscular blockers.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Features distinguishing serotonin syndrome",
+  "back": "Rapid onset, hyperreflexia and clonus after serotonergic drugs.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Sudden coma with brainstem signs: urgent test",
+  "back": "CT angiography for basilar artery occlusion.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Locked-in syndrome: preserved function",
+  "back": "Awareness, vertical eye movements and blinking.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 25,
+  "front": "Osmotic therapy doses for raised intracranial pressure",
+  "back": "Mannitol 0.5 to 1 g/kg or 3% saline 250 mL.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "CPOT score indicating significant pain",
+  "back": "3 or more on a 0 to 8 scale.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "RASS score of -2",
+  "back": "Briefly awakens with eye contact to voice for less than 10 seconds (light sedation).",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "CAM-ICU features required",
+  "back": "Acute or fluctuating change and inattention, plus altered consciousness or disorganized thinking.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Sedatives preferred over benzodiazepines in ventilated adults",
+  "back": "Propofol or dexmedetomidine.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Features of propofol infusion syndrome",
+  "back": "Metabolic acidosis, rhabdomyolysis, hyperkalemia, arrhythmia, cardiac failure.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Dexmedetomidine main adverse effects",
+  "back": "Bradycardia and hypotension.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Morphine problem in kidney failure",
+  "back": "Active metabolites accumulate, prolonging sedation.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Opioid broken down by tissue esterases",
+  "back": "Remifentanil.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Required before neuromuscular blockade",
+  "back": "Deep sedation with analgesia.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Typical timing of delirium tremens",
+  "back": "48 to 96 hours after the last drink.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Before or with glucose in alcohol dependence",
+  "back": "Thiamine.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "MRC sum score defining ICU-acquired weakness",
+  "back": "Below 48 of 60.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Commonest delirium subtype missed in older patients",
+  "back": "Hypoactive delirium.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Antipsychotic choice in Parkinson disease if essential",
+  "back": "Low-dose quetiapine.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 26,
+  "front": "Sedation interruption contraindications",
+  "back": "Active seizures, raised ICP, paralysis, severe hypoxemia, alcohol withdrawal, myocardial ischemia.",
+  "domain": "neurology"
+ },
+ {
+  "chapter": 27,
+  "front": "Restrictive transfusion threshold in GI bleeding",
+  "back": "Hemoglobin below 70 g/L; about 80 with significant cardiovascular disease.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Glasgow-Blatchford score allowing outpatient care",
+  "back": "0 or 1.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Timing of endoscopy in nonvariceal upper GI bleed",
+  "back": "Within 24 hours of presentation after resuscitation.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "PPI regimen after endoscopic hemostasis of a high-risk ulcer",
+  "back": "High-dose for 72 hours (80 mg bolus then 8 mg/h or intermittent).",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Drugs before endoscopy in suspected variceal bleed",
+  "back": "Terlipressin or octreotide plus ceftriaxone.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Endoscopy timing in variceal bleeding",
+  "back": "Within 12 hours once stabilized.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Patients for preemptive TIPS",
+  "back": "Child-Pugh C below 14, or B above 7 with active bleeding; within 72 hours.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Tranexamic acid in GI bleeding",
+  "back": "Not recommended; no mortality benefit and more venous thrombosis.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Definition of acute liver failure",
+  "back": "INR ≥1.5 and encephalopathy, no prior liver disease, within 26 weeks.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "King's College paracetamol criteria",
+  "back": "pH <7.30, or INR >6.5 plus creatinine >300 micromol/L plus grade 3 or 4 encephalopathy.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Ascitic fluid diagnosing spontaneous bacterial peritonitis",
+  "back": "Neutrophils 250 per microliter or more.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Albumin in spontaneous bacterial peritonitis",
+  "back": "1.5 g/kg day 1 and 1 g/kg day 3.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Diagnosis of acute pancreatitis",
+  "back": "2 of 3: typical pain, lipase or amylase ≥3 times normal, imaging.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Definition of severe acute pancreatitis",
+  "back": "Organ failure persisting more than 48 hours.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 27,
+  "front": "Bladder pressure defining abdominal compartment syndrome",
+  "back": "Above 20 mmHg with new organ dysfunction.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "ESPEN timing for enteral nutrition when oral intake is not possible?",
+  "back": "Start within 48 hours of ICU admission, once shock and severe hypoxemia or acidosis are controlled.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Usual ICU protein target and how to reach it?",
+  "back": "About 1.3 g/kg/day, increased progressively over the first several days.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Energy delivery in the first days of critical illness?",
+  "back": "Below full requirement, about no more than 70% of expenditure, advancing to 80 to 100% after day 3.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Preferred method to measure energy expenditure in the ICU?",
+  "back": "Indirect calorimetry; less reliable with high FiO2, air leaks, ECMO and renal replacement.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Calories supplied by propofol 1% emulsion?",
+  "back": "About 1.1 kcal/mL, mostly lipid; 30 mL/h gives nearly 800 kcal per day.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Gastric aspirate volume that justifies delaying enteral feed?",
+  "back": "Above 500 mL in 6 hours.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Accepted ways to confirm nasogastric tube position before use?",
+  "back": "Radiograph, or aspirate pH 5.5 or below where accepted; never the air insufflation test.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "First-line prokinetic for feeding intolerance?",
+  "back": "Erythromycin 100 to 250 mg IV three times daily for 2 to 4 days; check QT interval.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "When to start parenteral nutrition if enteral feeding is contraindicated in a well nourished adult?",
+  "back": "Within 3 to 7 days; earlier and cautiously if severely malnourished.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Maximum parenteral glucose and lipid infusion limits?",
+  "back": "Glucose about 5 mg/kg/min; lipid about 1.5 g/kg/day including propofol lipid.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Core biochemical feature of refeeding syndrome?",
+  "back": "Falling phosphate, with low potassium and magnesium, after carbohydrate is restarted following starvation.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "What must be given before glucose or feed in a patient at refeeding risk?",
+  "back": "Thiamine, for example 100 mg IV, continued daily for 5 to 7 days or more.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Starting energy dose for high refeeding risk?",
+  "back": "About 10 to 20 kcal/kg/day, as low as 5 in extreme cases, advancing over 4 to 7 days.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "ICU glucose target and insulin threshold?",
+  "back": "Start insulin above 10 mmol/L (180 mg/dL); target 7.8 to 10 mmol/L (140 to 180 mg/dL).",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 28,
+  "front": "Main finding of NICE-SUGAR?",
+  "back": "Tight glucose control (4.5 to 6.0 mmol/L) increased mortality and severe hypoglycemia.",
+  "domain": "gastrointestinal"
+ },
+ {
+  "chapter": 29,
+  "front": "Restrictive red cell threshold for stable non-bleeding ICU adults?",
+  "back": "Hemoglobin about 70 g/L (7 g/dL), one unit at a time with reassessment.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Why monitor ionized calcium in massive transfusion?",
+  "back": "Citrate in blood products binds calcium; keep ionized calcium above about 1.1 mmol/L.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Fibrinogen targets in major hemorrhage?",
+  "back": "Above 1.5 g/L generally and above 2 g/L in obstetric bleeding.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Platelet threshold for prophylaxis in non-bleeding marrow failure?",
+  "back": "Below 10 x 10^9/L.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Laboratory pattern of disseminated intravascular coagulation?",
+  "back": "Low platelets, long prothrombin time, low fibrinogen and very high D-dimer.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Transfusion overload versus transfusion lung injury?",
+  "back": "Overload: hypertension, raised venous pressure, responds to diuretic. Lung injury: noncardiogenic edema within 6 hours, often hypotension.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "First steps in any suspected transfusion reaction?",
+  "back": "Stop the transfusion, keep line open with saline, assess ABCs, check identity, return the unit to the laboratory.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Warfarin reversal for life-threatening bleeding?",
+  "back": "Four-factor prothrombin complex concentrate plus vitamin K 5 to 10 mg intravenously.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Reversal agent and dose for dabigatran?",
+  "back": "Idarucizumab 5 g IV, given as two 2.5 g doses.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Management of likely heparin-induced thrombocytopenia?",
+  "back": "Stop all heparin and start a therapeutic non-heparin anticoagulant before results; no early warfarin.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "ADAMTS13 activity that confirms thrombotic thrombocytopenic purpura?",
+  "back": "Below 10%; start plasma exchange and corticosteroids without waiting.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Drug contraindication of rasburicase?",
+  "back": "G6PD deficiency, because of hemolysis and methemoglobinemia.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Definition and antibiotic timing in febrile neutropenia?",
+  "back": "Neutrophils below 0.5 x 10^9/L with 38.3 C once or 38.0 C sustained; antipseudomonal therapy within 1 hour.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Initial treatment of suspected metastatic cord compression?",
+  "back": "Dexamethasone about 16 mg daily, whole-spine MRI within 24 hours and urgent referral.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 29,
+  "front": "Drug for significant CAR T-cell cytokine release syndrome?",
+  "back": "Tocilizumab 8 mg/kg IV (maximum 800 mg); add dexamethasone if poor response.",
+  "domain": "hematology"
+ },
+ {
+  "chapter": 30,
+  "front": "Adult dose and useful window of activated charcoal?",
+  "back": "50 g, mainly within about 1 hour; does not bind lithium, iron or alcohols well.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "North American and UK 4-hour treatment lines for acetaminophen?",
+  "back": "150 mg/L in North America and 100 mg/L in the United Kingdom.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "When to start acetylcysteine without a level?",
+  "back": "When a level cannot be obtained within 8 hours of ingestion, or with liver injury and suspected overdose.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Typical acid-base picture of adult salicylate poisoning?",
+  "back": "Mixed respiratory alkalosis and high anion gap metabolic acidosis.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Urine pH target for salicylate elimination?",
+  "back": "7.5 to 8.5 with sodium bicarbonate, keeping potassium replete.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Endpoint of naloxone titration?",
+  "back": "Adequate breathing, not full wakefulness; start 0.04 to 0.4 mg IV.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Key sign in the Hunter criteria for serotonin toxicity?",
+  "back": "Clonus: inducible, ocular or spontaneous.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Treatment for tricyclic toxicity with QRS over 100 ms?",
+  "back": "Sodium bicarbonate 1 to 2 mmol/kg boluses, target arterial pH 7.45 to 7.55.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "High-dose insulin starting regimen for calcium channel blocker poisoning?",
+  "back": "1 unit/kg bolus then 1 unit/kg/h, titrated, with glucose and potassium monitoring.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Lipid emulsion dose for local anesthetic systemic toxicity?",
+  "back": "20% lipid 1.5 mL/kg bolus, then 0.25 mL/kg/min.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Antidote and loading dose for ethylene glycol or methanol?",
+  "back": "Fomepizole 15 mg/kg IV, with dialysis when severe.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Why is pulse oximetry unreliable in carbon monoxide poisoning?",
+  "back": "It reads carboxyhemoglobin as oxygenated; use co-oximetry and give 100% oxygen.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Antidote for cyanide in smoke inhalation?",
+  "back": "Hydroxocobalamin 5 g IV over 15 minutes.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Atropine endpoint in organophosphate poisoning?",
+  "back": "Drying of bronchial secretions and clear chest; double the dose every 5 minutes.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 30,
+  "front": "Drug and shock limits in hypothermic arrest below 30 C?",
+  "back": "Withhold epinephrine and give no more than 3 shocks until rewarmed; continue CPR.",
+  "domain": "toxicology"
+ },
+ {
+  "chapter": 31,
+  "front": "Normal PaCO2 in pregnancy?",
+  "back": "About 4 kPa (30 mmHg), with bicarbonate about 18 to 21 mmol/L.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Why perform left uterine displacement after about 20 weeks?",
+  "back": "The uterus compresses the vena cava and aorta, reducing venous return and cardiac output.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Severe hypertension threshold in pregnancy and treatment timing?",
+  "back": "160/110 mmHg or more; treat within 30 to 60 minutes.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Magnesium sulfate regimen for eclampsia?",
+  "back": "4 g IV loading (some use 6 g), then 1 to 2 g/h for 24 hours after birth or last seizure.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "First clinical sign of magnesium toxicity and antidote?",
+  "back": "Loss of knee reflexes; give calcium gluconate 10% 10 mL IV.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Components of HELLP syndrome?",
+  "back": "Hemolysis, elevated liver enzymes and low platelets.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Features separating acute fatty liver of pregnancy from HELLP?",
+  "back": "Hypoglycemia, coagulopathy, raised ammonia and encephalopathy.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "The 4 Ts of postpartum hemorrhage?",
+  "back": "Tone, trauma, tissue and thrombin.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Tranexamic acid dosing in postpartum hemorrhage?",
+  "back": "1 g IV within 3 hours of birth; repeat if bleeding continues after 30 minutes or restarts within 24 hours.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Uterotonics to avoid in hypertension and in asthma?",
+  "back": "Ergometrine in hypertension; carboprost in asthma.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Maternal oxygen saturation target?",
+  "back": "At least 95%.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Definition of peripartum cardiomyopathy?",
+  "back": "Heart failure with ejection fraction below about 45% late in pregnancy or months after birth, without other cause.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Typical presentation of amniotic fluid embolism?",
+  "back": "Sudden hypoxemia, hypotension, right heart failure and coagulopathy around labor or birth.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Timing target for resuscitative delivery in maternal arrest?",
+  "back": "Deliver by 5 minutes when the fundus is at or above the umbilicus and circulation has not returned.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 31,
+  "front": "Glucose caveat for ketoacidosis in pregnancy?",
+  "back": "It can occur with only modestly raised or normal glucose; check ketones.",
+  "domain": "special_populations"
+ },
+ {
+  "chapter": 32,
+  "front": "Four elements of decision-making capacity?",
+  "back": "Understand, retain, weigh and communicate a choice, for a specific decision and time.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "What should a surrogate be asked to report?",
+  "back": "What the patient would have wanted, based on their values and earlier statements.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "What is a time-limited trial in intensive care?",
+  "back": "Agreed treatments with defined signs of success or failure and a set review date, often 48 to 72 hours.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "The SPIKES steps for breaking bad news?",
+  "back": "Setting, perception, invitation, knowledge, emotions, strategy and summary.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Ethical status of withholding versus withdrawing treatment?",
+  "back": "Generally regarded as ethically equivalent; both ask whether treatment still serves the patient.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Principle of double effect at end of life?",
+  "back": "Proportionate symptom relief is acceptable even if it might shorten dying; intent is comfort, not death.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Why not start neuromuscular blockers during withdrawal?",
+  "back": "They give no comfort and hide signs of distress.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "US apnea test thresholds for death by neurological criteria?",
+  "back": "PaCO2 at least 60 mmHg and 20 mmHg above baseline, pH below 7.30, with no breathing.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Temperature and blood pressure prerequisites in the US adult standard?",
+  "back": "At least 36 C; systolic at least 100 mmHg and mean at least 75 mmHg.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Signs of diabetes insipidus in a brain-dead donor?",
+  "back": "Large dilute urine output with rising sodium; give vasopressin or desmopressin.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Observation period before declaring death in circulatory death donation?",
+  "back": "Commonly 5 minutes of absent circulation.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Effect of altitude on trapped gas in air transfer?",
+  "back": "At about 8,000 ft cabin altitude, gas volume rises by about a third.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Oxygen reserve rule for transport?",
+  "back": "Carry at least double the calculated consumption.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "What does SBAR stand for?",
+  "back": "Situation, background, assessment, recommendation.",
+  "domain": "professional_practice"
+ },
+ {
+  "chapter": 32,
+  "front": "Key elements of disclosure after harm?",
+  "back": "Make the patient safe, explain openly, apologize, report, review and support staff.",
+  "domain": "professional_practice"
+ }
+]
